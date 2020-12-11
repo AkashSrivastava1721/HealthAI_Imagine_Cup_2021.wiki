@@ -1,5 +1,4 @@
 # Welcome to HealthAI
-# TEAM-HEALTHAI
 ![Logo](https://github.com/AkashSrivastava1721/HealthAI_Imagine_Cup_2021/blob/main/Images/HealthAI_Logo.png)
  
  
