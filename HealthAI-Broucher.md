@@ -12,6 +12,8 @@
 
 # Live Project Demo
 
+[![IMAGE ALT TEXT HERE](/Images/HealthAI_Logo.png)](#)
+
 # Live Project Link
 
 # Project Screeshots
