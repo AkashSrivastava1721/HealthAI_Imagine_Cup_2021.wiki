@@ -16,7 +16,7 @@
 
 # Live Project Link
 
-# Project Screeshots
+# Project Screenshots
 
 # Instructions to Test Project
 
