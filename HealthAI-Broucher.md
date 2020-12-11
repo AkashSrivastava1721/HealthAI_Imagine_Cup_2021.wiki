@@ -1,7 +1,4 @@
-# IMAGINE CUP 2021
-![Imagine Cup](https://static.toiimg.com/thumb/msid-79601153,width-800,height-400,resizemode-4/.jpg)
- 
- 
+# Welcome to HealthAI
 # TEAM-HEALTHAI
 ![Logo](https://github.com/AkashSrivastava1721/HealthAI_Imagine_Cup_2021/blob/main/Images/HealthAI_Logo.png)
  
