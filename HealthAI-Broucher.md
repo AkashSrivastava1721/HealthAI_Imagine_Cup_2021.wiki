@@ -12,7 +12,7 @@
 
 # Live Project Demo
 
-[![IMAGE ALT TEXT HERE](/Images/HealthAI_Logo.png)](#)
+[![Video](https://github.com/AkashSrivastava1721/HealthAI_Imagine_Cup_2021/blob/main/Images/HealthAI_Logo.png)](#)
 
 # Live Project Link
 
