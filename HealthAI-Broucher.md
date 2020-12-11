@@ -30,7 +30,7 @@
 
 # Implementation of Microsoft Technologies
 
-# Social Benifits of our Project
+# Social Benefits of our Project
 
 # Challenges faced while building the Project
 
