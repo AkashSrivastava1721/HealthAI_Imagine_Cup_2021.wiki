@@ -1,11 +1,2 @@
-<!-- Footer -->
-<footer class="page-footer font-small blue">
-
-  <!-- Copyright -->
-  <div class="footer-copyright text-center py-3">©
-    <a href="#">Made with ❤ HealthAI</a>
-  </div>
-  <!-- Copyright -->
-
-</footer>
-<!-- Footer -->
+> > > > > > > > > > > > > > > > > > > > > > > <a href="#">**Made with ❤ HealthAI**</a>
+***
