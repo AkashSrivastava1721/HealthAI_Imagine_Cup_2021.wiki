@@ -2,7 +2,7 @@
 ![Logo](https://github.com/AkashSrivastava1721/HealthAI_Imagine_Cup_2021/blob/main/Images/HealthAI_Logo.png)
  # Live Project Demo
 
-[![Video](#)](#)
+[![Video](https://vitacin-my.sharepoint.com/:v:/g/personal/mansi_parashar2018_vitstudent_ac_in/EahIskSgnH9JhnE8P_ALXRwBTIw_zVqAURSRwqq6YGoW2A?e=NRkBrk)](#)
 
 # Live Project Link
 
